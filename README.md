@@ -30,10 +30,10 @@ I build small tools for things I actually use: circuit simulators, desktop apps,
 ### 🚀 Featured
 
 <p align="center">
-  <a href="https://github.com/osmanevski/Odaxium"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=osmanevski&repo=Odaxium&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d&description_lines_count=3&disable_animations=true" alt="Odaxium"></a>
-  <a href="https://github.com/osmanevski/IndyMAT"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=osmanevski&repo=IndyMAT&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d&description_lines_count=3&disable_animations=true" alt="IndyMAT"></a>
-  <a href="https://github.com/osmanevski/Charger-Simulator"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=osmanevski&repo=Charger-Simulator&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d&description_lines_count=3&disable_animations=true" alt="Charger-Simulator"></a>
-  <a href="https://github.com/osmanevski/PhotoDesk"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=osmanevski&repo=PhotoDesk&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d&description_lines_count=3&disable_animations=true" alt="PhotoDesk"></a>
+  <a href="https://github.com/osmanevski/Odaxium"><img width="400" height="153" src="assets/pin-Odaxium.svg" alt="Odaxium"></a>
+  <a href="https://github.com/osmanevski/IndyMAT"><img width="400" height="153" src="assets/pin-IndyMAT.svg" alt="IndyMAT"></a>
+  <a href="https://github.com/osmanevski/Charger-Simulator"><img width="400" height="153" src="assets/pin-Charger-Simulator.svg" alt="Charger-Simulator"></a>
+  <a href="https://github.com/osmanevski/PhotoDesk"><img width="400" height="153" src="assets/pin-PhotoDesk.svg" alt="PhotoDesk"></a>
 </p>
 
 <details>
@@ -58,12 +58,12 @@ I build small tools for things I actually use: circuit simulators, desktop apps,
 ### 📈 Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=osmanevski&layout=compact&langs_count=6&disable_animations=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d" alt="Top languages">
+  <img height="170" src="assets/top-langs.svg" alt="Top languages">
   <img height="170" src="https://streak-stats.demolab.com?user=osmanevski&disable_animations=true&background=0d1117&border=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=c9d1d9&currStreakNum=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="Contribution streak">
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=osmanevski&bg_color=0d1117&color=c9d1d9&title_color=58a6ff&line=1f6feb&point=a5d6ff&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribution%20activity" alt="Contribution graph">
+  <img width="100%" src="assets/activity.svg" alt="Contribution graph">
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,45:12233f,100:0d1117&height=110&section=footer" alt="">
